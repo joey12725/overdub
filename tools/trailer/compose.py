@@ -34,7 +34,7 @@ STICKERS = [
     (64.2, 5.6, 1, "TAKE 2", "WALKS THROUGH IT."),
     (80.2, 3.6, 0, "TAKE 1", "OPENS THE WAY."), (84.0, 2.0, 0, "TAKE 1", "DIES."),
     (86.2, 4.6, 1, "TAKE 2", "SAVES TAKE 1."), (91.0, 1.0, 1, "TAKE 2", "DIES."),
-    (92.2, 5.3, 2, "TAKE 3", "SAVES TAKE 2."), (97.6, 1.4, 2, "TAKE 3", "DIES."),
+    (92.2, 5.7, 2, "TAKE 3", "SAVES TAKE 2."), (98.0, 1.0, 2, "TAKE 3", "DIES."),
     (99.2, 8.6, 3, "TAKE 4", "SAVES EVERYONE."),
     (112.1, 3.8, 2, "REPEAT", "LOOP YOURSELF."), (116.1, 3.8, 0, "REVERSE", "RUN YOURSELF BACKWARDS."),
     (120.1, 3.8, 1, "COMBINE", "GANG UP ON THEM."), (124.1, 5.8, 0, "DIE", "YOUR TAPE KEEPS ROLLING."),
@@ -54,7 +54,7 @@ SUBS = [
     (169.0, 8.0, "MOXIE", "Listen to that. All four of us. Nobody cut."),
     (188.0, 7.0, "TOLLIVER", "I've drafted a form for you. It has four signature lines."),
 ]
-HITS = [84.0, 91.0, 97.6, 112, 116, 120, 124, 130, 133, 151] + list(range(156, 168)) + [168]
+HITS = [84.0, 90.9, 98.0, 112, 116, 120, 124, 130, 133, 151] + list(range(156, 168)) + [168]
 
 
 def ease(x):
