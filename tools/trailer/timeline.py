@@ -32,7 +32,7 @@ L10, L11, L12 = "10-heavy-rotation", "11-the-archivist", "12-master-tape"
 # ── Act 1: a job for four, a crew of one ──
 shot(2, 10, "open", L1, 14, [(14, 8, 4, 17, 20, 38, 35), (24, 9, 4, 4.2, 52, 12, 35)], height=0.8, **rec(0))
 shot(12, 9, "machine", L12, 0.5, [(0.5, 19, 5, 10, 62, 20, 38), (2.75, 20.6, 5, 4.2, 24, 10, 38)], rate=0.25, height=1.2, **rec(0))
-shot(21, 9, "four_job", L4, 0, [(0, 9.5, 4.5, 8, 15, 22, 38), (2.25, 9.5, 4.2, 5, 50, 14, 38)], rate=0.25, height=0.6, **rec(0))
+shot(21, 9, "four_job", L4, 0, [(0, 9.5, 4.5, 8, 15, 22, 38), (2.25, 8, 4.4, 3.8, 50, 14, 38)], rate=0.25, height=0.6, **rec(0))
 shot(30, 7, "count_one", L1, 14, [(14, 0, 0, 3.4, -80, 6, 32), (21, 0, 0, 1.9, -45, 4, 32)], track=0, height=1.0, **rec(0))
 
 # ── Act 2: hold the door ──
